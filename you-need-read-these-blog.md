@@ -9,4 +9,6 @@ Welcome to the hacking-with-angular.github.io wiki!
 + [https://blog.budacode.com/2016/06/27/angular-2-best-practises/#](https://blog.budacode.com/2016/06/27/angular-2-best-practises/#)
 + [https://scotch.io/tag/angular2](https://scotch.io/tag/angular2)
 + [http://whatpixel.com/learn-angular2-from-scratch/](http://whatpixel.com/learn-angular2-from-scratch/)
++ [https://toddmotto.com/](https://toddmotto.com/)
+
 
